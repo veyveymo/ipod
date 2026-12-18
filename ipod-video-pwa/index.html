@@ -1,20 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#9fb6c9"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a0d14"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>iPod Video</title><link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css"></head>
-<body class="white scan">
+<body class="white">
 <button id="pill">＋ Load Videos</button>
-<main id="ipod">
+<div id="stage"><main id="ipod">
  <section id="lcd">
-  <header><i id="state">▶</i><b id="title">iPod</b><span><time id="clock"></time> 🔒&#xFE0E; 🔈&#xFE0E; <u id="batt"></u></span></header>
+  <header><i id="state">▶</i><b id="title">iPod</b><span><time id="clock"></time> <u id="batt"></u></span></header>
   <div id="view"></div>
-  <div id="np" hidden><video id="v" playsinline></video><canvas id="art" width="320" height="240"></canvas>
+  <div id="np" hidden><video id="v" playsinline></video>
    <div id="bar"><b id="name"></b><div id="meter"><i></i></div><small id="time"></small><button id="full" aria-label="Full screen">⛶</button></div></div>
-  <div id="boot"><svg viewBox="-50 -50 100 100"><circle r="40"/><ellipse rx="40" ry="14"/><ellipse class="spin" rx="18" ry="40"/><ellipse class="spin s2" rx="34" ry="40"/></svg></div>
   <div id="glass"></div>
  </section>
  <nav id="wheel"><button data-k="menu">MENU</button><button data-k="prev">⏮&#xFE0E;</button><button data-k="next">⏭&#xFE0E;</button><button data-k="play">⏯&#xFE0E;</button><button data-k="ok" aria-label="Select"></button></nav>
-</main>
-<p id="hint">Spin the wheel to scroll. Press the center to select. Drop videos onto the iPod.</p>
-<input id="file" type="file" multiple accept="video/mp4,video/webm,audio/*,.m4a" hidden>
+</main></div>
+<p id="hint">Spin the wheel to scroll. Press the center to select. Drop MP4 files onto the iPod.</p>
+<input id="file" type="file" multiple accept="video/mp4,video/webm" hidden>
 <script src="./app.js"></script></body></html>
