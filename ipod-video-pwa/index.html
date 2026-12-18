@@ -3,17 +3,17 @@
 <meta name="theme-color" content="#0a0d14"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>iPod Video</title><link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css"></head>
 <body class="white">
-<button id="pill">＋ Load Videos</button>
+<button id="pill">＋ Add Music</button>
 <div id="stage"><main id="ipod">
  <section id="lcd">
   <header><i id="state">▶</i><b id="title">iPod</b><span><time id="clock"></time> <u id="batt"></u></span></header>
   <div id="view"></div>
-  <div id="np" hidden><video id="v" playsinline></video>
-   <div id="bar"><b id="name"></b><div id="meter"><i></i></div><small id="time"></small><button id="full" aria-label="Full screen">⛶</button></div></div>
+  <div id="np" hidden><audio id="v"></audio><div id="art">♪</div>
+   <div id="bar"><b id="name"></b><div id="meter"><i></i></div><small id="time"></small></div></div>
   <div id="glass"></div>
  </section>
  <nav id="wheel"><button data-k="menu">MENU</button><button data-k="prev">⏮&#xFE0E;</button><button data-k="next">⏭&#xFE0E;</button><button data-k="play">⏯&#xFE0E;</button><button data-k="ok" aria-label="Select"></button></nav>
 </main></div>
-<p id="hint">Spin the wheel to scroll. Press the center to select. Drop MP4 files onto the iPod.</p>
-<input id="file" type="file" multiple accept="video/mp4,video/webm" hidden>
+<p id="hint">Spin the wheel to scroll. Press the center to select. Drop MP3 or M4A files onto the iPod.</p>
+<input id="file" type="file" multiple accept=".mp3,.m4a,audio/mpeg,audio/mp4" hidden>
 <script src="./app.js"></script></body></html>
