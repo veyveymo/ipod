@@ -7,7 +7,7 @@ const db=new Promise((res,rej)=>{const r=indexedDB.open('ipod',1);r.onupgradenee
 const tx=(m,f)=>db.then(d=>new Promise((res,rej)=>{const t=d.transaction('songs',m),q=f(t.objectStore('songs'));t.oncomplete=()=>res(q.result);t.onerror=t.onabort=()=>rej(t.error)}));
 const top_=()=>stack.at(-1),hue=n=>[...n].reduce((a,c)=>a*31+c.charCodeAt(0)&360,7)%360;
 function items(id){
- if(id==='main')return[['Music',()=>go('songs')],['Now Playing',()=>play(cur,false)],['Shuffle Songs',()=>play(Math.random()*lib.length|0)],['Add Music',pick],['Settings',()=>go('settings')]];
+ if(id==='main')return[['Music',()=>go('songs')],['Shuffle Songs',()=>play(Math.random()*lib.length|0)],['Add Music',pick],['Settings',()=>go('settings')]];
  if(id==='settings')return[[`Theme: ${cfg.theme}`,()=>{const a=['white','black','silver'];cfg.theme=a[(a.indexOf(cfg.theme)+1)%3];save()}],[`Clicker Sound: ${cfg.click?'On':'Off'}`,()=>{cfg.click=!cfg.click;save()}],[armed?'Press again to delete all':'Clear Library',()=>{if(armed)clear();else{armed=true}}]];
  return lib.map((m,i)=>['♪ '+m.name,()=>play(i)])}
 function render(anim){const s=top_(),list=items(s.id);s.i=Math.max(0,Math.min(s.i,list.length-1));
